@@ -1,0 +1,16 @@
+# Copy and paste these commands in Terminal (one by one):
+
+# 1. Navigate to your website folder
+cd /Users/kshitijijari/Desktop/MySpace/BusinessVendorApp/TradeHubWebsite
+
+# 2. Add GitHub remote (replace with your actual repo URL from GitHub)
+git remote add origin https://github.com/Kshitijijari09/tradehub-website.git
+
+# 3. Rename branch to main
+git branch -M main
+
+# 4. Push to GitHub
+git push -u origin main
+
+# After this, your code will be live on GitHub!
+# Then proceed to Netlify deployment steps below.
